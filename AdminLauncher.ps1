@@ -176,7 +176,8 @@ function Draw-Header {
     param ($allCols)
     [Console]::SetCursorPosition(0, 0)
     Write-Host ""
-    Write-Host "  ADMIN LAUNCHER" -ForegroundColor Cyan
+    Write-Host "  ADMIN LAUNCHER" -ForegroundColor Cyan -NoNewLine
+    Write-Host " V2.0" -ForegroundColor Grey
     Write-Host "  ------------------------------------------------------" -ForegroundColor DarkGray
     Write-Host "  " -NoNewline
     Write-Host "[UP/DOWN]" -ForegroundColor Yellow -NoNewline
